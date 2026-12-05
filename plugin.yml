@@ -1,0 +1,8 @@
+name: AnarchyRTP
+version: 1.1
+main: anarchy.rtp.RtpPlugin
+api-version: "1.20"
+commands:
+  rtp:
+    description: Open RTP menu
+    usage: /rtp

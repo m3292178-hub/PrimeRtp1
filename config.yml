@@ -1,0 +1,13 @@
+cooldown-seconds: 30
+
+# Дүйнөлөрдүн папка аттары (серверде кандай аталса, ошол)
+worlds:
+  overworld: world
+  nether: world_nether
+  end: world_the_end
+
+# Ар бир дүйнө үчүн RTP радиусу
+radius:
+  overworld: 10000
+  nether: 3000
+  end: 3000
